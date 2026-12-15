@@ -1,3 +1,5 @@
+<img width="2048" height="2048" alt="hf_20261215_223124_30434913-4914-43f2-9d0c-7b3080c422c9" src="https://github.com/user-attachments/assets/54d48936-1221-4013-9f95-3cb260d0d561" />
+
 # Production AI in Banking
 
 *Taking AI from Pilot to Production in a Regulated Bank*, by Tirumalarao Naidu.
